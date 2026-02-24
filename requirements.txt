@@ -1,0 +1,8 @@
+-e .
+transformers==4.57.6
+sentencepiece>=0.2
+matplotlib>=3.9
+gradio==6.17.3
+nbformat>=5.10
+ipykernel>=6
+pytest>=8
